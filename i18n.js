@@ -38,7 +38,7 @@ export const TRANSLATIONS = {
       titleZh: '铁与麦',
       titleEn: 'IRON & WHEAT',
       slogan: '方寸河谷定策，双桥铁骑决胜',
-      ctaTrailer: '观看 41 秒实机预告',
+      ctaTrailer: '观看 40 秒实机预告',
       ctaExplore: '探索双层沙盘',
       scrollCue: '下卷阅图'
     },
@@ -567,8 +567,8 @@ export const TRANSLATIONS = {
       note: '独立开发项目 · 采用 100% 开源及公域第三方美术/音频/字体资产（详见 Credits 署名清单）。'
     },
     modals: {
-      trailerTitle: '《铁与麦 / Iron & Wheat》41 秒实机演示',
-      trailerSub: '全段录自 Godot 4.7.2 + Rust 引擎实机运行，含原声交响配乐与战地拟音。',
+      trailerTitle: '《铁与麦 / Iron & Wheat》40 秒实机演示',
+      trailerSub: '全段录自 Godot 4.7.2 + Rust 引擎实机运行：极简美学、三大自主 AI 邻邦、原地交锋 × 1:1 实景下潜，含原声交响乐与战地拟音。',
       creditsTitle: '开源素材与公域资产署名',
       creditsSub: '完整辑录自项目 CREDITS_A1–A8 协议清单，严格遵守 CC-BY-SA 3.0 / CC-BY / SIL OFL / MIT / CC0 许可条款。',
       creditsWebHeading: '本官网直接使用的衍生与展示素材',
@@ -617,7 +617,7 @@ export const TRANSLATIONS = {
       titleZh: '铁与麦',
       titleEn: 'IRON & WHEAT',
       slogan: 'Rule the Valley by Chart. Win the Bridge by Steel.',
-      ctaTrailer: 'Watch 41s Gameplay Reel',
+      ctaTrailer: 'Watch 40s Gameplay Reel',
       ctaExplore: 'Explore the Diorama',
       scrollCue: 'Unfurl the Chart'
     },
@@ -1146,8 +1146,8 @@ export const TRANSLATIONS = {
       note: 'Independent game project built with 100% open-licensed & public-domain third-party art, audio, and fonts (see Credits).'
     },
     modals: {
-      trailerTitle: 'Iron & Wheat — 41s In-Engine Gameplay Reel',
-      trailerSub: 'Captured directly from Godot 4.7.2 + Rust with orchestral soundtrack and live battlefield foley.',
+      trailerTitle: 'Iron & Wheat — 40s In-Engine Gameplay Reel',
+      trailerSub: 'Captured directly from Godot 4.7.2 + Rust: minimalist UI, 3 autonomous AI rivals, zero-cut skirmishes & 1:1 dive-in battles with orchestral score and live foley.',
       creditsTitle: 'Open-License & Public-Domain Credits',
       creditsSub: 'Compiled verbatim from CREDITS_A1–A8 in compliance with CC-BY-SA 3.0, CC-BY, SIL OFL 1.1, MIT, and CC0 terms.',
       creditsWebHeading: 'Direct Web Showcase & Derivative Assets',
