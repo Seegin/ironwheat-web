@@ -1,0 +1,494 @@
+{
+  "project": {
+    "title_zh": "铁与麦",
+    "title_en": "Iron & Wheat",
+    "domain": "ironwheat.com",
+    "policy": "100% open-licensed and public-domain third-party assets (CC0 1.0, Public Domain, MIT, SIL OFL 1.1, CC-BY 3.0, CC-BY 4.0, CC-BY-SA 3.0). Zero proprietary commercial game assets.",
+    "compiled_from": [
+      "CREDITS_A1.md",
+      "CREDITS_A2.md",
+      "CREDITS_A3.md",
+      "CREDITS_A4.md",
+      "CREDITS_A5.md",
+      "CREDITS_A6.md",
+      "CREDITS_A7.md",
+      "CREDITS_A8.md"
+    ]
+  },
+  "licenses": {
+    "CC0 1.0": {
+      "name": "Creative Commons Zero 1.0 Universal (Public Domain Dedication)",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution_required": false,
+      "share_alike": false
+    },
+    "Public Domain": {
+      "name": "Public Domain (PD-old-100-expired / Historical Archives)",
+      "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution_required": false,
+      "share_alike": false
+    },
+    "MIT": {
+      "name": "MIT License",
+      "url": "https://opensource.org/licenses/MIT",
+      "attribution_required": true,
+      "share_alike": false
+    },
+    "SIL OFL 1.1": {
+      "name": "SIL Open Font License, Version 1.1",
+      "url": "https://scripts.sil.org/OFL",
+      "attribution_required": true,
+      "share_alike": false
+    },
+    "CC-BY 3.0": {
+      "name": "Creative Commons Attribution 3.0 Unported",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "attribution_required": true,
+      "share_alike": false
+    },
+    "CC-BY 4.0": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution_required": true,
+      "share_alike": false
+    },
+    "CC-BY-SA 3.0": {
+      "name": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "attribution_required": true,
+      "share_alike": true
+    }
+  },
+  "web_showcase_assets": [
+    {
+      "web_path": "web/assets/audio/theme-preview.mp3",
+      "alternate_path": "web/assets/audio/theme-preview.ogg",
+      "title": "Honor Bound (Preview Excerpt)",
+      "title_zh": "征战 · 荣誉所系（试听节选）",
+      "author": "Omri Lahav (Wildfire Games / 0 A.D.)",
+      "license": "CC-BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/audio/music/Honor_Bound.ogg",
+      "modifications": "Loudness-normalized (-16 LUFS EBU R128) for game integration, then excerpted (0:00-0:52) with 1.5s fade-in and 3.0s fade-out and encoded to 128 kbps MP3 and Ogg Vorbis (-q:a 4) for web preview. Derivative audio files remain licensed under CC-BY-SA 3.0."
+    },
+    {
+      "web_path": "web/assets/audio/dawn-preview.mp3",
+      "alternate_path": "web/assets/audio/dawn-preview.ogg",
+      "title": "Sunrise (Preview Excerpt)",
+      "title_zh": "战略 · 晨曦（试听节选）",
+      "author": "Omri Lahav (Wildfire Games / 0 A.D.)",
+      "license": "CC-BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/audio/music/Sunrise.ogg",
+      "modifications": "Loudness-normalized (-16 LUFS EBU R128) for game integration, then trimmed leading silence (0:00.40-0:52.40) with 1.5s fade-in and 3.0s fade-out and encoded to 128 kbps MP3 and Ogg Vorbis (-q:a 4) for web preview. Derivative audio files remain licensed under CC-BY-SA 3.0."
+    },
+    {
+      "web_path": "web/assets/textures/compass-1591-sepia.webp",
+      "title": "1591 Portolan Atlas Compass Rose (Sepia Cartographic Overlay)",
+      "author": "Joan Martines (1591)",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Compass_Rose_Cropped_from_Martines_Atlas_1591_(03_of_14).jpg",
+      "modifications": "Isolated transparent RGBA sepia-ink overlay converted to WebP."
+    },
+    {
+      "web_path": "web/assets/textures/compass-1748-engraving.webp",
+      "title": "1748 Mariner's Compass & Armillary Sphere Engraving",
+      "author": "Emanuel Bowen (1748)",
+      "license": "Public Domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Compass_rose_detail_from_1748_Bowen_Mariner%E2%80%99s_Compass_and_Armillary_Sphere_-_Geographicus_-_CircleofWinds-bowen-1747_(cropped).jpg",
+      "modifications": "Circular transparent RGBA cutout converted to WebP."
+    },
+    {
+      "web_path": "web/assets/textures/parchment-grain.webp",
+      "title": "Seamless Antique Vellum Paper Grain (Paper 006)",
+      "author": "Lennart Demes (ambientCG)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://ambientcg.com/view?id=Paper006",
+      "modifications": "Warm antique parchment color grade resized to seamless 512x512 WebP tile."
+    },
+    {
+      "web_path": "web/assets/icons/*.svg",
+      "title": "16 Curated Medieval Strategy & Tactical SVG Icons",
+      "author": "Delapouite, Lorc, and Skoll (game-icons.net)",
+      "license": "CC-BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://github.com/game-icons/icons",
+      "upstream_commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+      "modifications": "Opaque square backgrounds removed, silhouettes framed at 81% scale inside 512x512 viewBox with warm metallic/heraldic gradients and dark ink outlines.",
+      "icon_authors": {
+        "wheat.svg": { "author": "Lorc", "upstream": "lorc/wheat.svg" },
+        "iron.svg": { "author": "Lorc", "upstream": "lorc/metal-bar.svg" },
+        "swords.svg": { "author": "Lorc", "upstream": "lorc/crossed-swords.svg" },
+        "castle.svg": { "author": "Delapouite", "upstream": "delapouite/castle.svg" },
+        "shield.svg": { "author": "Delapouite", "upstream": "delapouite/templar-shield.svg" },
+        "archer.svg": { "author": "Delapouite", "upstream": "delapouite/archer.svg" },
+        "pikeman.svg": { "author": "Delapouite", "upstream": "delapouite/pikeman.svg" },
+        "cavalry.svg": { "author": "Delapouite", "upstream": "delapouite/cavalry.svg" },
+        "cannon.svg": { "author": "Lorc", "upstream": "lorc/cannon.svg" },
+        "siege-ram.svg": { "author": "Skoll", "upstream": "skoll/siege-ram.svg" },
+        "banner.svg": { "author": "Delapouite", "upstream": "delapouite/knight-banner.svg" },
+        "crown.svg": { "author": "Delapouite", "upstream": "delapouite/imperial-crown.svg" },
+        "scroll.svg": { "author": "Delapouite", "upstream": "delapouite/scroll-quill.svg" },
+        "compass.svg": { "author": "Lorc", "upstream": "lorc/compass.svg" },
+        "hourglass.svg": { "author": "Lorc", "upstream": "lorc/hourglass.svg" },
+        "caravan.svg": { "author": "Delapouite", "upstream": "delapouite/old-wagon.svg" }
+      }
+    },
+    {
+      "web_path": "web/assets/fonts/Cinzel-Regular.ttf",
+      "alternate_path": "web/assets/fonts/Cinzel-Bold.ttf",
+      "title": "Cinzel Regular & Bold Display Serif",
+      "author": "Natanael Gama / NDISCOVER (The Cinzel Project Authors)",
+      "license": "SIL OFL 1.1",
+      "license_url": "https://scripts.sil.org/OFL",
+      "source_url": "https://github.com/NDISCOVER/Cinzel",
+      "copyright": "Copyright 2020 The Cinzel Project Authors. Copyright (c) 2012 Natanael Gama (www.ndiscovered.com).",
+      "modifications": "Unmodified upstream TTF files."
+    }
+  ],
+  "categories": [
+    {
+      "id": "A1",
+      "name_en": "Orchestral Background Music",
+      "name_zh": "交响原声配乐",
+      "entries": [
+        {
+          "title": "0 A.D. Original Soundtrack (7 Tracks: Sunrise, Harvest Festival, Forging a City-State, Taiko 2, Honor Bound, You are Victorious!, Dried Tears)",
+          "author": "Wildfire Games — Lead Composer: Omri Lahav; additional percussion by Jeff Willet; live performances by Avior Rokah (trumpet), Marta Mc'Cave Dayan (flute), Shir-Ran Yinon (violin/viola), M. Packman (cello), Avital Rom (Celtic harp), Dror Parker (frame drum/darbuka/toms)",
+          "license": "CC-BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source_url": "https://play0ad.com/media/music/",
+          "repository_url": "https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/audio/LICENSE.txt",
+          "website": "http://www.wildfiregames.com/",
+          "attribution_required": true,
+          "share_alike_disclosure": "Tracks were loudness-normalized via two-pass EBU R128 loudnorm (-16 LUFS, true peak <= -1.0 dBTP) and re-encoded to Ogg Vorbis (-q:a 5, 44.1 kHz stereo) for Godot 4, with ~52s web showcase excerpts (theme-preview, dawn-preview) encoded to MP3/OGG with 1.5s fade-in and 3.0s fade-out. Per CC-BY-SA 3.0, all modified and derivative audio files remain licensed under CC-BY-SA 3.0."
+        },
+        {
+          "title": "Heroic Demise [Updated Version]",
+          "author": "Matthew Pablo",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/heroic-demise-updated-version",
+          "website": "http://www.matthewpablo.com/",
+          "attribution_required": true,
+          "modifications": "Embedded cover art stripped, head/tail digital silence trimmed with gentle fades, loudness-normalized (-16 LUFS), and encoded to Ogg Vorbis."
+        },
+        {
+          "title": "Battle Theme A",
+          "author": "cynicmusic",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://opengameart.org/content/battle-theme-a",
+          "website": "http://cynicmusic.com",
+          "attribution_required": false,
+          "modifications": "Loudness-normalized (-16 LUFS) and encoded to Ogg Vorbis."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "name_en": "Studio Foley & Battlefield Sound Effects",
+      "name_zh": "战地拟音与界面音效",
+      "entries": [
+        {
+          "title": "0 A.D. Audio Library (Combat, Movement, Horns, Siege & Composite Ambient Loops)",
+          "author": "Wildfire Games",
+          "license": "CC-BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source_url": "https://github.com/0ad/0ad/tree/master/binaries/data/mods/public/audio",
+          "website": "http://www.wildfiregames.com/",
+          "attribution_required": true,
+          "share_alike_disclosure": "Mastered to 44.1 kHz WAV/OGG (28 Hz high-pass, true-peak -1.5 dB). All 0 A.D.-derived SFX and composite ambient loops (ambient_wind_river_*, ambient_battle_distant_*) remain licensed under CC-BY-SA 3.0."
+        },
+        {
+          "title": "8 Sacred Tibetan Singing Bowl Chimes & Alerts (02_250Hz_Cup_Bowl_Hit.wav)",
+          "author": "Tera Mangala (Didier Poglio)",
+          "license": "CC-BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "source_url": "https://opengameart.org/content/8-sacred-tibetan-singing-bowl-chimes-alerts-100-acoustic-wav",
+          "required_notice": "Audio by Tera Mangala (Didier Poglio) — https://store.teramangala.com",
+          "attribution_required": true
+        },
+        {
+          "title": "Big Explosion (DeathFlash.flac)",
+          "author": "Blender Foundation",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/big-explosion",
+          "attribution_required": true
+        },
+        {
+          "title": "Crossbow Sounds (crossbow_dryshot.flac)",
+          "author": "HolgiB",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/crossbow-sounds",
+          "attribution_required": true
+        },
+        {
+          "title": "Crossbow Shot (Crossbow Shot.wav)",
+          "author": "spookymodem",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/crossbow-shot",
+          "attribution_required": true
+        },
+        {
+          "title": "Paper Pages Sounds (paper_pages.flac)",
+          "author": "Vinrax",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/paper-pages-sounds",
+          "attribution_required": true
+        },
+        {
+          "title": "Kenney Interface Sounds & RPG Audio",
+          "author": "Kenney (Kenney Vleugels)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/interface-sounds",
+          "attribution_required": false
+        },
+        {
+          "title": "OpenGameArt CC0 Foley Collection (Cannons, Black Powder, Gong, War Horn, Coin Drop, Distant Explosions)",
+          "author": "Thimras, kurt, rubberduck, StumpyStrust, Vinrax, pauliuw, NenadSimic",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://opengameart.org/",
+          "attribution_required": false
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "name_en": "3D Stylized Medieval Buildings, Castles & Wonders",
+      "name_zh": "3D 中世纪城建、城堡与奇观模型",
+      "entries": [
+        {
+          "title": "KayKit — Medieval Hexagon Pack (1.0) (23 Building Models)",
+          "author": "Kay Lousberg (KayKit)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+          "website": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+          "attribution_required": false
+        },
+        {
+          "title": "Quaternius — Medieval Village Pack (Town Keep, Stable, Academy)",
+          "author": "Tomás Laulhé (Quaternius)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://quaternius.com/packs/medievalvillage.html",
+          "attribution_required": false
+        },
+        {
+          "title": "Kenney — Nature Kit & Pirate Kit (Wood Bridge, River Dock)",
+          "author": "Kenney (Kenney Vleugels)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/nature-kit",
+          "attribution_required": false
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "name_en": "3D Stylized Characters, Warhorses, Siege & Armory",
+      "name_zh": "3D 雕塑兵模、战马、攻城器械与军械",
+      "entries": [
+        {
+          "title": "KayKit Character Pack: Adventurers 1.0",
+          "author": "Kay Lousberg (KayKit)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+          "attribution_required": false
+        },
+        {
+          "title": "Quaternius RPG Characters, Ultimate Modular Men, Ultimate Animated Animals, Pirate Kit & Medieval Weapons",
+          "author": "Tomás Laulhé (Quaternius)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://quaternius.com/packs/rpgcharacters.html",
+          "attribution_required": false
+        },
+        {
+          "title": "Kenney Castle Kit (Trebuchet, Catapult, Ballista, Battering Ram)",
+          "author": "Kenney (Kenney Vleugels)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/castle-kit",
+          "attribution_required": false
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "name_en": "3D Nature, Resource Deposits & Map Landmarks",
+      "name_zh": "3D 植被、矿脉与大地图地标",
+      "entries": [
+        {
+          "title": "Quaternius Ultimate Nature, Ultimate Fantasy RTS, Medieval Village, Survival, Ships & Modular Dungeons Packs",
+          "author": "Tomás Laulhé (Quaternius)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://quaternius.com/packs/ultimatenature.html",
+          "attribution_required": false
+        },
+        {
+          "title": "Kenney Nature Kit, Fantasy Town Kit, Castle Kit & Space Kit",
+          "author": "Kenney (Kenney Vleugels)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/nature-kit",
+          "attribution_required": false
+        },
+        {
+          "title": "KayKit Medieval Hexagon Pack 1.0 & Dungeon Remastered 1.0",
+          "author": "Kay Lousberg (KayKit)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+          "attribution_required": false
+        }
+      ]
+    },
+    {
+      "id": "A6",
+      "name_en": "Strategy UI Icons, Resource Pips & Command Grid",
+      "name_zh": "战略界面图标、资源与指令徽章",
+      "entries": [
+        {
+          "title": "Game-Icons.net Curated Strategy Icon Suite (100 In-Game Icons; 16 Web Showcase SVGs)",
+          "author": "Delapouite, Lorc, Skoll, Caro Asercion, Carl Olsen, Cathelineau, Catsu, DarkZaitzev, Faithtoken, Guard13007, and HeavenlyDog",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://github.com/game-icons/icons",
+          "website": "https://game-icons.net",
+          "upstream_commit": "82d948812bfe3f269ef8f731dcdb07b08160edc4",
+          "required_notice": "Icons made by Delapouite, Lorc, Skoll, Caro Asercion, Carl Olsen, Cathelineau, Catsu, DarkZaitzev, Faithtoken, Guard13007, and HeavenlyDog — available on https://game-icons.net.",
+          "attribution_required": true,
+          "modifications": "Removed opaque #000 square backgrounds, scaled silhouettes to 81% inside a 512x512 viewBox, applied strategic metallic/heraldic gradients and dark ink outlines (#1b1316) with subtle drop shadows."
+        }
+      ]
+    },
+    {
+      "id": "A7",
+      "name_en": "UI Chrome, Antique Parchment Cartography & Heraldry",
+      "name_zh": "古羊皮纸舆图、罗盘玫瑰与纹章界面",
+      "entries": [
+        {
+          "title": "Portolan Atlas Compass Rose (1591)",
+          "author": "Joan Martines (1591)",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Compass_Rose_Cropped_from_Martines_Atlas_1591_(03_of_14).jpg",
+          "attribution_required": false
+        },
+        {
+          "title": "Mariner's Compass & Armillary Sphere Engraving (1748)",
+          "author": "Emanuel Bowen (1748)",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Compass_rose_detail_from_1748_Bowen_Mariner%E2%80%99s_Compass_and_Armillary_Sphere_-_Geographicus_-_CircleofWinds-bowen-1747_(cropped).jpg",
+          "attribution_required": false
+        },
+        {
+          "title": "RPG GUI Construction Kit v1.0",
+          "author": "Lamoot",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/rpg-gui-construction-kit-v10",
+          "attribution_required": true,
+          "modifications": "Sliced into 9-slice brass frames, medallions, slots, and seamlessly tiled crinkled parchment."
+        },
+        {
+          "title": "Banner / Flag / Scroll Ribbons",
+          "author": "Ville Seppanen (Osmic)",
+          "license": "CC-BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/",
+          "source_url": "https://opengameart.org/content/banner-flag-scroll",
+          "attribution_required": true,
+          "modifications": "Individually isolated transparent RGBA ribbon banners."
+        },
+        {
+          "title": "Paper 006 (Seamless PBR Parchment)",
+          "author": "Lennart Demes (ambientCG)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://ambientcg.com/view?id=Paper006",
+          "attribution_required": false
+        },
+        {
+          "title": "Kenney Fantasy UI Borders, UI Pack: RPG Expansion & UI Pack",
+          "author": "Kenney (Kenney Vleugels)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/fantasy-ui-borders",
+          "attribution_required": false
+        },
+        {
+          "title": "Historical Seals, Heraldic Shields, Laurel Wreaths & Parchment Sheets",
+          "author": "Historical Archives of Sombor (1840), The National Archives UK (c. 1301), Historical 1545 Seal, Wikimedia Commons Contributors, Z.I.Maj, VWolfdog, ege",
+          "license": "Public Domain",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source_url": "https://commons.wikimedia.org/",
+          "attribution_required": false
+        }
+      ]
+    },
+    {
+      "id": "A8",
+      "name_en": "PBR Terrain/Water Textures, VFX Particles & Open Typography",
+      "name_zh": "地形水体材质、特效粒子与开源字体",
+      "entries": [
+        {
+          "title": "Cinzel Regular & Cinzel Bold",
+          "author": "Natanael Gama / NDISCOVER (The Cinzel Project Authors)",
+          "license": "SIL OFL 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "source_url": "https://github.com/NDISCOVER/Cinzel",
+          "copyright": "Copyright 2020 The Cinzel Project Authors. Copyright (c) 2012 Natanael Gama (www.ndiscovered.com).",
+          "attribution_required": true
+        },
+        {
+          "title": "Noto Serif SC & Noto Sans SC",
+          "author": "Google LLC / Adobe Systems Incorporated (notofonts/noto-cjk)",
+          "license": "SIL OFL 1.1",
+          "license_url": "https://scripts.sil.org/OFL",
+          "source_url": "https://github.com/notofonts/noto-cjk",
+          "copyright": "Copyright (c) Google LLC / Adobe Systems Incorporated.",
+          "attribution_required": true
+        },
+        {
+          "title": "Three.js Water Normal Map (waternormals.jpg)",
+          "author": "three.js authors",
+          "license": "MIT",
+          "license_url": "https://github.com/mrdoob/three.js/blob/dev/LICENSE",
+          "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/textures/waternormals.jpg",
+          "copyright": "Copyright (c) 2010-2026 three.js authors.",
+          "attribution_required": true
+        },
+        {
+          "title": "Kenney Particle Pack 1.1 (VFX Sprites)",
+          "author": "Kenney (Kenney Vleugels; Godot mirror by Hugo Locurcio / Calinou)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://kenney.nl/assets/particle-pack",
+          "attribution_required": false
+        },
+        {
+          "title": "Seamless PBR Terrain & Water Caustics Textures",
+          "author": "Lennart Demes (ambientCG), Amal Kumar & Rob Tuytel (Poly Haven), mads & mkwong98 (OpenGameArt)",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source_url": "https://polyhaven.com/",
+          "attribution_required": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 · 未知海域 | 铁与麦 Iron &amp; Wheat</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    @font-face {
+      font-family: 'Cinzel';
+      src: url('/assets/fonts/Cinzel-Regular.ttf') format('truetype');
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Cinzel';
+      src: url('/assets/fonts/Cinzel-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-display: swap;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: radial-gradient(circle at 50% 35%, #132338 0%, #08101a 72%);
+      color: #f7efdc;
+      font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      overflow: hidden;
+    }
+    .watermark {
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      width: min(76vmin, 560px);
+      height: min(76vmin, 560px);
+      background: url('/assets/textures/compass-1591-sepia.webp') center / contain no-repeat;
+      filter: invert(0.85) sepia(0.75) saturate(1.4) hue-rotate(5deg);
+      opacity: 0.08;
+      pointer-events: none;
+    }
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 520px;
+      width: 100%;
+      text-align: center;
+      padding: clamp(2.2rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 3rem);
+      background: rgba(13, 24, 38, 0.82);
+      border: 1px solid rgba(216, 178, 99, 0.34);
+      backdrop-filter: blur(12px);
+    }
+    .crest {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 1.25rem;
+      display: block;
+    }
+    .code {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: clamp(2.8rem, 7vw, 4.2rem);
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #d8b263;
+      margin: 0 0 0.5rem;
+      line-height: 1;
+    }
+    .rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin: 1rem auto 1.25rem;
+      max-width: 200px;
+    }
+    .rule::before, .rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(216, 178, 99, 0.6), transparent);
+    }
+    .rule span {
+      width: 6px;
+      height: 6px;
+      transform: rotate(45deg);
+      background: #d8b263;
+    }
+    h1 {
+      font-family: 'Noto Serif SC', 'Songti SC', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin: 0 0 0.5rem;
+    }
+    .sub {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #d8b263;
+      margin: 0 0 1.25rem;
+    }
+    p {
+      margin: 0 0 2rem;
+      color: #a8b8c8;
+      font-size: 0.94rem;
+      line-height: 1.75;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.85rem;
+      background: #8f241e;
+      border: 1px solid rgba(255, 207, 105, 0.55);
+      color: #f7efdc;
+      text-decoration: none;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+    }
+    .btn:hover {
+      background: #a82b24;
+      border-color: #ffcf69;
+      transform: translateY(-1px);
+    }
+    .btn:focus-visible {
+      outline: 2px solid #ffcf69;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="watermark" aria-hidden="true"></div>
+  <main>
+    <img class="crest" src="/favicon.svg" alt="铁与麦 Iron &amp; Wheat" width="48" height="48">
+    <p class="code">404</p>
+    <div class="rule" aria-hidden="true"><span></span></div>
+    <h1>此境尚在舆图迷雾之外</h1>
+    <p class="sub">Terra Incognita · Beyond the Chart</p>
+    <p>所寻页面未载入河谷古舆图。返回主营，重观双桥烽火。<br>This page lies beyond the charted valley. Return to camp at ironwheat.com.</p>
+    <a class="btn" href="/">返回《铁与麦》主营 · Return Home</a>
+  </main>
+</body>
+</html>

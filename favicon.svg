@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="brass" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffdc86"/>
+      <stop offset="50%" stop-color="#d8b263"/>
+      <stop offset="100%" stop-color="#9e7430"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="18" y1="12" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7efdc"/>
+      <stop offset="60%" stop-color="#d8b263"/>
+      <stop offset="100%" stop-color="#a8803c"/>
+    </linearGradient>
+  </defs>
+  <!-- Deep Sea-Chart Shield Medallion -->
+  <path d="M32 3L56 12V32C56 46.5 45.2 55.8 32 61C18.8 55.8 8 46.5 8 32V12L32 3Z" fill="#08101a" stroke="url(#brass)" stroke-width="2.4"/>
+  <path d="M32 7.5L51.5 14.8V31.8C51.5 43.6 42.7 51.5 32 56.2C21.3 51.5 12.5 43.6 12.5 31.8V14.8L32 7.5Z" stroke="#d8b263" stroke-opacity="0.38" stroke-width="1"/>
+  <!-- Crossed Broadsword (Bottom-Left to Top-Right) -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 16L42.5 23.5L24.5 41.5L21 38L39 20L45 16Z" fill="url(#steel)"/>
+    <path d="M18.5 34.5L28 44" stroke="url(#brass)" stroke-width="2.6"/>
+    <path d="M22.5 39.5L17 45" stroke="url(#brass)" stroke-width="2.4"/>
+    <circle cx="16" cy="46" r="2.2" fill="#8f241e" stroke="#ffcf69" stroke-width="1"/>
+  </g>
+  <!-- Crossed Golden Wheat Stalk (Bottom-Right to Top-Left) -->
+  <g stroke="url(#brass)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 46C39 39 29 29 20 18"/>
+    <!-- Wheat grains -->
+    <ellipse cx="22.5" cy="21" rx="2.1" ry="3.8" transform="rotate(-48 22.5 21)" fill="#ffcf69" stroke="none"/>
+    <ellipse cx="27.2" cy="22.2" rx="1.9" ry="3.5" transform="rotate(-12 27.2 22.2)" fill="#d8b263" stroke="none"/>
+    <ellipse cx="23.5" cy="26.8" rx="1.9" ry="3.5" transform="rotate(-78 23.5 26.8)" fill="#d8b263" stroke="none"/>
+    <ellipse cx="31.5" cy="26.5" rx="1.9" ry="3.5" transform="rotate(-12 31.5 26.5)" fill="#ffcf69" stroke="none"/>
+    <ellipse cx="28" cy="31.2" rx="1.9" ry="3.5" transform="rotate(-78 28 31.2)" fill="#ffcf69" stroke="none"/>
+    <ellipse cx="36" cy="31.2" rx="1.8" ry="3.2" transform="rotate(-12 36 31.2)" fill="#d8b263" stroke="none"/>
+    <ellipse cx="32.5" cy="35.6" rx="1.8" ry="3.2" transform="rotate(-78 32.5 35.6)" fill="#d8b263" stroke="none"/>
+    <!-- Whiskers -->
+    <path d="M19 17L16.5 13.5M23 16.5L22 13M18.5 21L15 20.5" stroke="#ffcf69" stroke-width="1"/>
+  </g>
+  <!-- Center Diamond Rivet -->
+  <path d="M32 29.2L34.8 32L32 34.8L29.2 32Z" fill="#ffcf69"/>
+</svg>

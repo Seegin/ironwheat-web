@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>铁与麦 Iron &amp; Wheat — 历史策略 × 45° 即时战术独立游戏</title>
+  <meta name="description" content="方寸河谷定策，双桥铁骑决胜。1591 航海古舆图 4X 战略沙盘与 45° 三维即时战场无缝贯通的历史策略独立游戏。">
+  <meta name="theme-color" content="#08101a">
+  <link rel="canonical" href="https://ironwheat.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="铁与麦 Iron &amp; Wheat">
+  <meta property="og:title" content="铁与麦 Iron &amp; Wheat — 方寸河谷定策，双桥铁骑决胜">
+  <meta property="og:description" content="1591 航海古舆图 4X 战略沙盘 × 45° 实时 3D 战术战场。Rule the Valley by Chart. Win the Bridge by Steel.">
+  <meta property="og:url" content="https://ironwheat.com/">
+  <meta property="og:image" content="https://ironwheat.com/assets/media/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="《铁与麦 / Iron &amp; Wheat》45° 双桥实机战斗俯瞰">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="铁与麦 Iron &amp; Wheat — Historical Strategy × Real-Time 3D Tactics">
+  <meta name="twitter:description" content="Rule the Valley by Chart. Win the Bridge by Steel. 1591 Portolan 4X strategy fused with live 45° 3D tactical battles.">
+  <meta name="twitter:image" content="https://ironwheat.com/assets/media/og-cover.jpg">
+
+  <!-- Typography: Self-hosted Cinzel in styles.css + Noto Serif SC / Noto Sans SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Structured Data (VideoGame) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "铁与麦 Iron & Wheat",
+    "alternateName": ["铁与麦", "Iron & Wheat"],
+    "url": "https://ironwheat.com/",
+    "image": "https://ironwheat.com/assets/media/og-cover.jpg",
+    "description": "Historical 4X grand strategy on a 1591 Portolan river valley seamlessly unified with live 45-degree 3D real-time tactical battles.",
+    "genre": ["Historical Strategy", "4X Strategy", "Real-Time Tactics"],
+    "playMode": "SinglePlayer",
+    "gamePlatform": ["PC", "Windows", "Linux"],
+    "inLanguage": ["zh-CN", "en"],
+    "author": {
+      "@type": "Organization",
+      "name": "Seegin",
+      "url": "https://ironwheat.com/",
+      "sameAs": "https://github.com/Seegin/ironwheat-web"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skipToMain">跳至正文</a>
+
+  <!-- ======================================================================
+       FLOATING MINIMAL HEADER
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#hero" aria-label="铁与麦 Iron &amp; Wheat">
+        <svg class="brand-crest" viewBox="0 0 64 64" width="32" height="32" fill="none" aria-hidden="true">
+          <path d="M32 4L55 12.5V31.5C55 45.4 44.6 54.6 32 59.8C19.4 54.6 9 45.4 9 31.5V12.5L32 4Z" stroke="currentColor" stroke-width="2.2" fill="rgba(8,16,26,0.65)"/>
+          <path d="M44 17L41.8 23.8L24.8 40.8L21.6 37.6L38.6 20.6L44 17Z" fill="currentColor"/>
+          <path d="M19 34.5L28 43.5M22.5 39.5L17.5 44.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M45 45C38.5 38.5 29.5 29.5 21 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="24" cy="22" r="2.2" fill="#ffcf69"/>
+          <circle cx="29" cy="26.5" r="2.1" fill="#ffcf69"/>
+          <circle cx="34" cy="31.5" r="2" fill="#ffcf69"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-zh" data-i18n="nav.brandZh">铁与麦</span>
+          <span class="brand-en" data-i18n="nav.brandEn">IRON &amp; WHEAT</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航" data-i18n-aria="a11y.navLabel">
+        <a href="#dual-layer" data-nav-link="dual-layer" data-i18n="nav.dualLayer">双层玩法</a>
+        <a href="#arsenal" data-nav-link="arsenal" data-i18n="nav.arsenal">兵模城建</a>
+        <a href="#civilizations" data-nav-link="civilizations" data-i18n="nav.civilizations">四大文明</a>
+        <a href="#gallery" data-nav-link="gallery" data-i18n="nav.gallery">实机画廊</a>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Soundtrack Pill (Muted by default) -->
+        <div class="audio-pill" id="audio-pill">
+          <button type="button" class="audio-toggle" id="audio-toggle" aria-pressed="false" data-i18n-aria="a11y.audioToggle">
+            <span class="eq-bars" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+            <span class="audio-label" id="audio-label" data-i18n="nav.audioOff">原声 · 静默</span>
+          </button>
+          <button type="button" class="audio-switch" id="audio-switch" title="切换试听曲目" data-i18n-aria="a11y.audioSwitch">
+            <span class="audio-switch-icon" aria-hidden="true">↻</span>
+          </button>
+        </div>
+
+        <!-- Bilingual Switch -->
+        <div class="lang-switch" role="group" data-i18n-aria="a11y.langSwitch">
+          <button type="button" class="lang-btn is-active" data-lang-btn="zh" aria-pressed="true">中文</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="a11y.mobileMenuOpen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" data-i18n-aria="a11y.navLabel">
+        <a href="#dual-layer" data-i18n="nav.dualLayer">双层玩法</a>
+        <a href="#arsenal" data-i18n="nav.arsenal">兵模城建</a>
+        <a href="#civilizations" data-i18n="nav.civilizations">四大文明</a>
+        <a href="#gallery" data-i18n="nav.gallery">实机画廊</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn-brass-sm" id="mobile-audio-btn">
+          <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span id="mobile-audio-label" data-i18n="nav.audioOff">原声 · 静默</span>
+        </button>
+        <button type="button" class="btn-brass-sm" id="mobile-track-btn" data-i18n="nav.switchTrackHint">换曲</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ====================================================================
+         SECTION 1 · FULL-VIEWPORT CINEMATIC HERO
+         ==================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-media" aria-hidden="true">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/media/hero-poster.webp"
+        >
+          <source src="assets/media/hero-loop.mp4" type="video/mp4">
+        </video>
+        <div class="hero-vignette"></div>
+        <div class="hero-compass-watermark"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-i18n="hero.eyebrow">历史策略 × 45° 即时战术</p>
+
+        <h1 class="hero-lockup">
+          <span class="hero-title-zh" data-i18n="hero.titleZh">铁与麦</span>
+          <span class="brass-diamond-rule" aria-hidden="true"><span></span></span>
+          <span class="hero-title-en" data-i18n="hero.titleEn">IRON &amp; WHEAT</span>
+        </h1>
+
+        <p class="hero-slogan" data-i18n="hero.slogan">方寸河谷定策，双桥铁骑决胜</p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-crimson" id="open-trailer-hero">
+            <span class="btn-play-tri" aria-hidden="true">▶</span>
+            <span data-i18n="hero.ctaTrailer">观看 41 秒实机预告</span>
+          </button>
+          <a class="btn-brass-ghost" href="#dual-layer" data-i18n="hero.ctaExplore">探索双层沙盘</a>
+        </div>
+      </div>
+
+      <a class="hero-scroll-cue" href="#dual-layer">
+        <span data-i18n="hero.scrollCue">下卷阅图</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2 · DUAL-LAYER SEAMLESS SHOWCASE
+         ==================================================================== -->
+    <section class="section section-navy" id="dual-layer">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="roman-badge" data-i18n="dualLayer.roman">Ⅰ</span>
+          <p class="section-eyebrow" data-i18n="dualLayer.eyebrow">DUAL-LAYER ARCHITECTURE</p>
+          <h2 class="section-title" data-i18n="dualLayer.title">一幅舆图，两重尺度</h2>
+          <p class="section-lead" data-i18n="dualLayer.lead">在 1591 羊皮纸河谷运筹城邦与军路，烽烟起时亲临 45° 双桥战场指挥每名兵卒。</p>
+        </header>
+
+        <!-- Interactive Split-Curtain Stage -->
+        <div class="split-frame brass-frame" data-reveal>
+          <div class="split-stage" id="split-stage" style="--split: 50%;">
+            <img
+              id="split-img-left"
+              class="split-img split-img-under"
+              src="assets/beauty/beauty-valley-panorama.webp"
+              alt="1591 古舆战略河谷全景"
+              width="1600"
+              height="900"
+              draggable="false"
+            >
+            <img
+              id="split-img-right"
+              class="split-img split-img-over"
+              src="assets/beauty/beauty-battle-panorama.webp"
+              alt="45° 双桥即时战术战场"
+              width="1600"
+              height="900"
+              draggable="false"
+            >
+
+            <span class="stage-corner-tag stage-corner-left" data-i18n="dualLayer.labelLeft">古舆战略层 · 1591 PORTOLAN</span>
+            <span class="stage-corner-tag stage-corner-right" data-i18n="dualLayer.labelRight">45° 即时战场 · LIVE TACTICS</span>
+
+            <div class="split-divider" aria-hidden="true"></div>
+            <div
+              class="split-handle"
+              id="split-handle"
+              role="slider"
+              tabindex="0"
+              aria-valuemin="5"
+              aria-valuemax="95"
+              aria-valuenow="50"
+              data-i18n-aria="a11y.splitSlider"
+            >
+              <span class="split-handle-arrows" aria-hidden="true">◂</span>
+              <span class="split-handle-rose" aria-hidden="true">✦</span>
+              <span class="split-handle-arrows" aria-hidden="true">▸</span>
+            </div>
+          </div>
+
+          <div class="split-toolbar">
+            <div class="split-presets" role="group">
+              <button type="button" class="pill-btn" data-split-preset="85" data-i18n="dualLayer.presetStrategy">Ⅰ · 古舆战略 85%</button>
+              <button type="button" class="pill-btn is-active" data-split-preset="50" data-i18n="dualLayer.presetSplit">双层对剖 50%</button>
+              <button type="button" class="pill-btn" data-split-preset="15" data-i18n="dualLayer.presetBattle">Ⅱ · 45° 战局 15%</button>
+            </div>
+
+            <div class="split-mode-wrap">
+              <span class="split-mode-hint" id="hud-mode-hint" data-i18n="dualLayer.hudHintBeauty">当前：Godot 4.7.2 无 HUD 纯享 3D 实机渲染</span>
+              <button type="button" class="pill-btn pill-btn-accent" id="hud-toggle-btn" aria-pressed="false" data-i18n="dualLayer.hudToggleBeauty">实机界面对照</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Step Hairline Loop -->
+        <ol class="loop-strip" id="dual-steps" data-reveal></ol>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3 · INTERACTIVE COMMANDER'S WAR TABLE
+         ==================================================================== -->
+    <section class="section section-deep" id="tactics">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="roman-badge" data-i18n="tactics.roman">Ⅱ</span>
+          <p class="section-eyebrow" data-i18n="tactics.eyebrow">COMMANDER’S WAR TABLE</p>
+          <h2 class="section-title" data-i18n="tactics.title">阵型与克制 · 匈牙利无交叉变阵</h2>
+          <p class="section-lead" data-i18n="tactics.lead">实时验算《铁与麦》确定性战术法则——切换阵型，迎击胸甲骑兵冲锋或长弓箭雨齐射。</p>
+        </header>
+
+        <div class="war-table brass-frame" data-reveal>
+          <div class="war-table-stage">
+            <canvas id="tactics-canvas" width="1280" height="720" aria-label="交互式军棋战术推演沙盘"></canvas>
+            <span class="war-table-badge" data-i18n="tactics.badge">INTERACTIVE SIMULATION · PURE CANVAS</span>
+          </div>
+
+          <div class="war-table-controls">
+            <div class="tactics-group">
+              <span class="tactics-group-label" data-i18n="tactics.formationsLabel">选择阵型</span>
+              <div class="tactics-btn-row" id="formation-buttons" role="group"></div>
+            </div>
+
+            <div class="tactics-group tactics-group-actions">
+              <span class="tactics-group-label" data-i18n="tactics.actionsLabel">战术推演</span>
+              <div class="tactics-btn-row">
+                <button type="button" class="action-pill action-pill-crimson" data-tactics-action="cavalry">
+                  <span aria-hidden="true">⚔</span>
+                  <span data-i18n="tactics.actions.cavalry">模拟骑兵冲锋</span>
+                </button>
+                <button type="button" class="action-pill" data-tactics-action="volley">
+                  <span aria-hidden="true">➶</span>
+                  <span data-i18n="tactics.actions.volley">模拟箭雨齐射</span>
+                </button>
+                <button type="button" class="action-pill action-pill-ghost" data-tactics-action="reset">
+                  <span aria-hidden="true">↺</span>
+                  <span data-i18n="tactics.actions.reset">重整队列</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tactics-telemetry" role="status" aria-live="polite">
+            <span class="telemetry-diamond" aria-hidden="true">◆</span>
+            <p id="tactics-telemetry" data-i18n="tactics.outcomes.idle">点选 [Z/X/C/V] 体验匈牙利算法无交叉变阵，并触发骑兵冲锋或箭雨齐射检验克制法则。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4 · 3D SCULPTED ARSENAL & FLOATING CITADEL DIORAMA
+         ==================================================================== -->
+    <section class="section section-navy" id="arsenal">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="roman-badge" data-i18n="arsenal.roman">Ⅲ</span>
+          <p class="section-eyebrow" data-i18n="arsenal.eyebrow">3D SCULPTED ARSENAL &amp; CITADEL DIORAMA</p>
+          <h2 class="section-title" data-i18n="arsenal.title">纯码雕塑兵模与微缩中世纪城邦</h2>
+          <p class="section-lead" data-i18n="arsenal.lead">九大跨时代兵种通过 MultiMesh 同屏列阵；中世纪城堡、城区与三阶奇观构成活态微缩河谷。</p>
+        </header>
+
+        <!-- Part A · Museum Regiments Frame -->
+        <div class="museum-showcase brass-frame" data-reveal>
+          <div class="museum-stage">
+            <img
+              id="arsenal-img-lineup"
+              class="museum-img is-visible"
+              src="assets/beauty/beauty-troops-lineup.webp"
+              alt="《铁与麦》七大 3D 雕塑作战兵模陈列"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+            <img
+              id="arsenal-img-closeup"
+              class="museum-img"
+              src="assets/beauty/beauty-troops-closeup.webp"
+              alt="《铁与麦》黄金时刻合兵前锋近景"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </div>
+          <div class="museum-bar">
+            <div class="museum-tabs" role="tablist">
+              <button type="button" class="pill-btn is-active" role="tab" aria-selected="true" data-arsenal-view="lineup" data-i18n="arsenal.viewLineup">七大作战兵模陈列</button>
+              <button type="button" class="pill-btn" role="tab" aria-selected="false" data-arsenal-view="closeup" data-i18n="arsenal.viewCloseup">黄金时刻合兵前锋</button>
+            </div>
+            <p class="museum-caption" id="arsenal-caption" data-i18n="arsenal.captionLineup">暖石陈列台实机渲染：攻城冲车、重盾长矛、长弓手、胸甲重骑、劲弩手、帝国火绳枪与野战青铜轻炮</p>
+          </div>
+        </div>
+
+        <!-- 9-Archetype Interactive Roster Inspector -->
+        <div class="roster-block" data-reveal>
+          <p class="sub-eyebrow" data-i18n="arsenal.rosterHeading">九大兵种图鉴 · 择一检视</p>
+          <div class="unit-strip" id="unit-strip" role="tablist"></div>
+          <div class="unit-folio brass-frame" id="unit-folio" role="tabpanel"></div>
+        </div>
+
+        <!-- Subtle Chapter Rule -->
+        <div class="chapter-divider" aria-hidden="true"><span>◆</span></div>
+
+        <!-- Part B · Floating Medieval Citadel Diorama -->
+        <div class="citadel-block" data-reveal>
+          <div class="citadel-head">
+            <p class="section-eyebrow" data-i18n="arsenal.citadelEyebrow">MINIATURE TABLETOP CITADEL</p>
+            <h3 class="citadel-title" data-i18n="arsenal.citadelTitle">浮雕城邦 · 邻接城区与三阶奇观</h3>
+            <p class="section-lead" data-i18n="arsenal.citadelLead">按地形落子四大城区获取邻接增益，并沿石基、脚手架至竣工三阶段矗立河谷奇观。</p>
+          </div>
+
+          <figure class="citadel-float-stage">
+            <img
+              class="citadel-float-img"
+              src="assets/beauty/beauty-citadels-diorama.webp"
+              alt="《铁与麦》微缩中世纪城堡、大教堂奇观与风车麦田 3D 沙盘"
+              width="1600"
+              height="900"
+              loading="lazy"
+            >
+          </figure>
+
+          <div class="district-pills" id="district-pills" role="tablist"></div>
+          <div class="district-detail" id="district-detail" role="tabpanel"></div>
+
+          <div class="wonders-strip">
+            <span class="wonders-heading" data-i18n="arsenal.wondersLabel">三阶 3D 实景奇观</span>
+            <div class="wonders-list" id="wonders-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5 · FOUR CIVILIZATIONS & SCENARIOS (1591 PARCHMENT FOLIO BAND)
+         ==================================================================== -->
+    <section class="section section-parchment" id="civilizations">
+      <div class="parchment-watermark" aria-hidden="true"></div>
+      <div class="container parchment-inner">
+        <header class="section-head section-head-ink" data-reveal>
+          <span class="roman-badge roman-badge-ink" data-i18n="civilizations.roman">Ⅳ</span>
+          <p class="section-eyebrow" data-i18n="civilizations.eyebrow">ILLUMINATED FOLIO · FOUR CIVILIZATIONS</p>
+          <h2 class="section-title" data-i18n="civilizations.title">四大非对称文明与河谷剧本</h2>
+          <p class="section-lead" data-i18n="civilizations.lead">同一片双桥河谷，四种截然不同的立国哲学——农耕筑垒、逐草迁营、山麓锻甲或通渠征税。</p>
+        </header>
+
+        <!-- 4 Heraldic Civilization Tabs -->
+        <div class="civ-tabs" id="civ-tabs" role="tablist" data-reveal></div>
+
+        <!-- Atlas Dossier -->
+        <article class="civ-dossier" id="civ-dossier" role="tabpanel" data-reveal></article>
+
+        <!-- Sepia-Brass Rule -->
+        <div class="parchment-divider" aria-hidden="true"><span>◆</span></div>
+
+        <!-- 4 Playable Scenarios -->
+        <div class="scenarios-block" data-reveal>
+          <div class="scenarios-head">
+            <h3 class="scenarios-title" data-i18n="civilizations.scenariosTitle">四大实机可玩剧本</h3>
+            <span class="scenarios-sub" data-i18n="civilizations.scenariosSub">PLAYABLE CAMPAIGN SCENARIOS</span>
+          </div>
+          <div class="scenarios-grid" id="scenarios-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6 · IN-ENGINE GALLERY & DEVELOPMENT CHRONICLE
+         ==================================================================== -->
+    <section class="section section-navy" id="gallery">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <span class="roman-badge" data-i18n="gallery.roman">Ⅴ</span>
+          <p class="section-eyebrow" data-i18n="gallery.eyebrow">IN-ENGINE GALLERY &amp; CHRONICLE</p>
+          <h2 class="section-title" data-i18n="gallery.title">实机画廊与开发纪年</h2>
+          <p class="section-lead" data-i18n="gallery.lead">每一帧皆采自 Godot 4.7.2 + Rust 引擎真实运行画面，点击任意画幅进入全屏检视。</p>
+        </header>
+
+        <div class="gallery-filters" id="gallery-filters" role="tablist" data-reveal></div>
+        <div class="gallery-grid" id="gallery-grid" data-reveal></div>
+
+        <!-- Development Chronicle -->
+        <div class="chronicle-block" data-reveal>
+          <div class="chronicle-head">
+            <h3 class="chronicle-title" data-i18n="gallery.chronicleTitle">里程碑纪年</h3>
+            <span class="chronicle-sub" data-i18n="gallery.chronicleSub">VERIFIED GIT MILESTONES</span>
+          </div>
+          <ol class="chronicle-timeline" id="chronicle-timeline"></ol>
+          <dl class="metrics-bar" id="metrics-bar"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       SECTION 7 · MINIMAL FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="footer-crest" src="favicon.svg" alt="" width="40" height="40" aria-hidden="true">
+      <p class="footer-brand">
+        <span>铁与麦</span>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <span class="footer-brand-en">IRON &amp; WHEAT</span>
+      </p>
+      <p class="footer-tagline" data-i18n="footer.tagline">方寸河谷定策，双桥铁骑决胜</p>
+
+      <div class="footer-contact">
+        <a class="footer-domain" href="https://ironwheat.com/">ironwheat.com</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a class="footer-email" href="mailto:seegin@ironwheat.com">seegin@ironwheat.com</a>
+        <button type="button" class="copy-email-btn" id="copy-email-btn" data-i18n="footer.copyEmail">复制邮箱</button>
+      </div>
+
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="open-trailer-footer" data-i18n="footer.watchTrailer">观看实机预告</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" class="footer-link-btn" id="open-credits-btn" data-i18n="footer.creditsBtn">开源素材署名 Credits</button>
+        <span aria-hidden="true">/</span>
+        <a class="footer-link-btn" href="https://github.com/Seegin/ironwheat-web" target="_blank" rel="noopener noreferrer" data-i18n="footer.githubBtn">GitHub 仓库</a>
+      </div>
+
+      <p class="footer-note" data-i18n="footer.note">独立开发项目 · 采用 100% 开源及公域第三方美术/音频/字体资产（详见 Credits 署名清单）。</p>
+    </div>
+  </footer>
+
+  <!-- Hidden Ambient Soundtrack Player (Muted/Paused by Default) -->
+  <audio id="bgm-audio" preload="none" loop></audio>
+
+  <!-- ======================================================================
+       MODAL 1 · THEATER TRAILER MODAL
+       ====================================================================== -->
+  <div class="modal-overlay" id="trailer-modal" role="dialog" aria-modal="true" aria-labelledby="trailer-modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog modal-trailer">
+      <div class="modal-head">
+        <div>
+          <h2 class="modal-title" id="trailer-modal-title" data-i18n="modals.trailerTitle">《铁与麦 / Iron &amp; Wheat》41 秒实机演示</h2>
+          <p class="modal-sub" data-i18n="modals.trailerSub">全段录自 Godot 4.7.2 + Rust 引擎实机运行，含原声交响配乐与战地拟音。</p>
+        </div>
+        <button type="button" class="modal-close" data-modal-close data-i18n-aria="a11y.closeModal">✕</button>
+      </div>
+      <div class="trailer-video-wrap">
+        <video
+          id="trailer-video"
+          controls
+          playsinline
+          preload="none"
+          poster="assets/media/og-cover.jpg"
+        >
+          <source src="assets/media/trailer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 2 · FULLSCREEN GALLERY LIGHTBOX
+       ====================================================================== -->
+  <div class="modal-overlay" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog modal-lightbox">
+      <button type="button" class="modal-close lightbox-close" data-modal-close data-i18n-aria="a11y.closeModal">✕</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" data-i18n-aria="a11y.prevImage">‹</button>
+        <img id="lightbox-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E" alt="" width="1600" height="900">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" data-i18n-aria="a11y.nextImage">›</button>
+      </div>
+      <div class="lightbox-caption">
+        <div class="lightbox-meta">
+          <span class="lightbox-tag" id="lightbox-tag"></span>
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+        </div>
+        <h3 class="lightbox-title" id="lightbox-title"></h3>
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL 3 · OPEN-LICENSE CREDITS LEDGER
+       ====================================================================== -->
+  <div class="modal-overlay" id="credits-modal" role="dialog" aria-modal="true" aria-labelledby="credits-modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog modal-credits">
+      <div class="modal-head">
+        <div>
+          <h2 class="modal-title" id="credits-modal-title" data-i18n="modals.creditsTitle">开源素材与公域资产署名</h2>
+          <p class="modal-sub" data-i18n="modals.creditsSub">完整辑录自项目 CREDITS_A1–A8 协议清单，严格遵守 CC-BY-SA 3.0 / CC-BY / SIL OFL / MIT / CC0 许可条款。</p>
+        </div>
+        <button type="button" class="modal-close" data-modal-close data-i18n-aria="a11y.closeModal">✕</button>
+      </div>
+      <div class="credits-body" id="credits-body">
+        <p class="credits-status" data-i18n="modals.creditsLoading">正在载入署名清单…</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
